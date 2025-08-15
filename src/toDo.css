@@ -1,0 +1,114 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+
+.container{
+    width:100%;
+    height:100vh;
+    background-color: #020238;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+     width:30%; 
+    height:50vh; 
+    text-align: center;
+}
+
+.box img{
+    width:10%;
+    height:10%;
+}
+.box h3{
+    color:white;
+    text-align: center;
+    margin: 10px 10px;
+}
+
+.box input{
+    margin:15px 4px;
+    padding:10px 5px;
+    width:85%;
+    outline:none;
+    border:none;
+    background: transparent;
+    border-radius: 5px;
+
+}
+
+.AddItems{
+background-color: #f9f6f6;
+width:70%;
+height:15%;
+display: flex;
+justify-content:center ;
+align-items: center;
+border: 1px solid;
+border-radius: 5px;
+margin: 20px 50px;
+}
+
+.showItems{
+    background-color: #055569;
+    color:white;
+    width:70%;
+    height:15%;
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    border: 1px solid;
+    border-radius: 5px;
+    margin: 20px 50px; 
+}
+.eachItem{
+    
+    width: 95%;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    background: transparent;
+
+  
+}
+
+.eachItem h3{
+    color:rgb(241, 241, 243);
+}
+.eachItem i{
+    color:rgb(236, 232, 232);
+}
+
+.showItemss button{
+    /* background-color: blueviolet; */
+   padding: 10px 10px;
+   border:none;
+   border-radius: 5px;
+   cursor: pointer;
+}
+
+.myIcons{
+    /* background-color: blue; */
+    width:20%;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+
+/* .eachItem i:hover{
+    background-color: white; 
+    color: red;
+} */
+
+.showItems i:hover{
+color:red;
+/* background-color: rgb(10, 117, 210); */
+cursor: pointer;
+
+}
+
+
+

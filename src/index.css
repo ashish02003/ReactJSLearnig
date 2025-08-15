@@ -1,13 +1,62 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* .heading{
+  color:#a52a2a;
+  text-align: center;
+  text-transform: uppercase;
+  margin:30px;
+  /* font-family: 'Baloo Bhaina 2', cursive; */
+  /* font-family: 'Ubuntu', sans-serif;
+} */ 
+
+/* .images{
+  display: flex;
+  justify-content: center;
+  
+} */
+/* .images img{
+  width:250px;
+  height:250px;
+  
+} */
+
+.active_class{
+color:#060606;
+border-bottom: 3px solid rgb(26, 5, 189);
+
+
+}
+.Nav_bar a{
+  text-decoration: none;
+}
+
+
+
+.Nav_bar{width: 100%;
+line-height: 60px;
+background-color: rgb(15, 218, 218);
+font-size: 25px;
+display: flex;
+justify-content: space-around;
+}
+
+.Search_input{
+  /* background-color:#060606; */
+  text-align: center;
+  margin:10px auto;
+  display: block;
+  width:20%;
+}
+
+.Search_input input{
+  padding:12px 10px;
+  margin: 2px 3px;
+  border-radius:5px;
+  font-size:bold;
+  outline: none;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
